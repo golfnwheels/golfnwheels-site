@@ -37,31 +37,33 @@ button{font:inherit}
 .dr{flex:1;position:relative;display:grid;grid-template-rows:auto 1fr auto;padding:clamp(20px,4vw,48px);color:#fff;text-decoration:none;overflow:hidden;transition:flex .5s cubic-bezier(.2,.8,.2,1)}
 .dr.w{background:radial-gradient(120% 90% at 50% 70%,#2a2f36 0%,#15181c 60%)}
 .dr.g{background:radial-gradient(120% 90% at 50% 70%,#1d9a4b 0%,#0f5c2b 70%)}
-.dr:hover,.dr:focus-visible{flex:1.45}
+@media(hover:hover){.dr:hover,.dr:focus-visible{flex:1.45}}
 .dr .top{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;opacity:.85}
 .dr .top .lg{display:inline-flex}.dr .top img{width:64px;height:auto}
 .dr .art{display:grid;place-items:center;padding:12px 0}
 .dr .art svg{width:min(78%,420px);max-height:38svh;height:auto;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
-.dr.w:hover .art svg,.dr.w:focus-visible .art svg{transform:rotate(200deg)}
-.dr.g:hover .art svg,.dr.g:focus-visible .art svg{transform:translateY(-18px) rotate(-25deg)}
+@media(hover:hover){.dr.w:hover .art svg,.dr.w:focus-visible .art svg{transform:rotate(200deg)}.dr.g:hover .art svg,.dr.g:focus-visible .art svg{transform:translateY(-18px) rotate(-25deg)}}
 .sign{font-size:clamp(44px,7.5vw,104px);font-weight:900;text-transform:uppercase;font-stretch:125%}
 .dr.g .sign{color:#fff}.dr.w .sign{color:#fff}
 .sub{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px;font-size:16px}
 .go{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:600;white-space:nowrap}
 .dr.w .go{background:var(--chrome);color:#15181c}
 .dr.g .go{background:var(--lime);color:#0b3d1c}
-.split{position:absolute;inset:0 auto 0 50%;width:0}
-@media(max-width:700px){.dr{padding:16px 12px}.dr:hover,.dr:focus-visible{flex:1}.dr .top{font-size:12px}.dr .top img{width:40px}.dr .art svg{width:88%}.sign{font-size:clamp(26px,8.4vw,44px);font-stretch:100%;overflow-wrap:anywhere}.sub{font-size:13px}.sub>span:first-child{display:none}.go{padding:10px 14px;font-size:14px}}
+.dr .top>span{display:inline-flex;align-items:center;gap:10px}.dr .top .mb{display:none}
+@media(max-width:700px){#door{flex-direction:column}.dr.g{order:-1;flex:1.2}.dr .top .dk{display:none}.dr .top .mb{display:inline-flex}.dr{padding:18px 20px 22px;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto 1fr;column-gap:10px}.dr .top{grid-column:1/-1;font-size:13px}.dr .top img{width:44px}.dr .art{grid-column:2;grid-row:2;padding:0;align-self:center}.dr .art svg{width:min(44vw,210px);max-height:none}.dr>div:last-child{grid-column:1;grid-row:2;align-self:center}.sign{font-size:clamp(34px,10.5vw,50px);font-stretch:110%}.sub{flex-direction:column;align-items:flex-start;gap:14px;font-size:14px}.sub>span:first-child{opacity:.85}.go{padding:11px 18px;font-size:15px}}
+@media(hover:none){.dr.w .art svg{animation:gnwSpin 1.6s cubic-bezier(.2,.8,.2,1) .2s both}.dr.g .art svg{animation:gnwHop 1.3s ease-out .4s both}.dr:active .art svg{transform:scale(.94)}}
+@keyframes gnwSpin{from{transform:rotate(-220deg)}to{transform:none}}
+@keyframes gnwHop{0%,55%,85%,100%{transform:none}30%{transform:translateY(-24px)}72%{transform:translateY(-8px)}}
 </style>
 <main id="door" aria-label="Choose a shop">
   <a class="dr w" href="#rims" aria-label="Shop rims and wheels">
-    <div class="top"><span class="lg"><img src="img/logo-mark.png" alt=""></span>Golf &amp; Wheels Exchange · Oakville</div>
+    <div class="top"><span class="dk"><span class="lg"><img src="img/logo-mark.png" alt=""></span>Golf &amp; Wheels Exchange · Oakville</span><span class="mb">Call or Text 647-923-9394</span></div>
     <div class="art"><svg viewBox="-110 -110 220 220" aria-hidden="true"><defs><radialGradient id="tr" r="1"><stop offset=".72" stop-color="#22262c"/><stop offset="1" stop-color="#0b0d10"/></radialGradient><linearGradient id="cr" x1="0" y1="-1" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset=".55" stop-color="#b9bfc7"/><stop offset="1" stop-color="#7e858e"/></linearGradient></defs><circle r="104" fill="url(#tr)"/><g fill="none" stroke="#2c3138" stroke-width="3"><circle r="96"/><circle r="88"/></g><circle r="74" fill="#3a4048"/><circle r="70" fill="url(#cr)"/><circle r="62" fill="#1b1f24"/><g id="sp"><path d="M-7 -14 L-13 -60 Q0 -66 13 -60 L7 -14Z" fill="url(#cr)"/><path d="M-3 -16 L-5 -58 L5 -58 L3 -16Z" fill="#fff" opacity=".35"/></g><use href="#sp" transform="rotate(72)"/><use href="#sp" transform="rotate(144)"/><use href="#sp" transform="rotate(216)"/><use href="#sp" transform="rotate(288)"/><circle r="20" fill="url(#cr)"/><circle r="9" fill="#2a2f36"/><g fill="#555c65"><circle cy="-14" r="2.6"/><circle cy="-14" r="2.6" transform="rotate(72)"/><circle cy="-14" r="2.6" transform="rotate(144)"/><circle cy="-14" r="2.6" transform="rotate(216)"/><circle cy="-14" r="2.6" transform="rotate(288)"/></g></svg></div>
     <div><div class="sign">Rims &amp; Wheels</div><div class="sub"><span id="cw">OEM and aftermarket sets, most on tires</span><span class="go">Shop Rims →</span></div></div>
   </a>
   <a class="dr g" href="#golf" aria-label="Shop golf clubs">
-    <div class="top"><span>Call or Text 647-923-9394</span></div>
-    <div class="art"><svg viewBox="-110 -110 220 230" aria-hidden="true"><defs><radialGradient id="bl" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff"/><stop offset=".7" stop-color="#e8ece6"/><stop offset="1" stop-color="#b9c2b5"/></radialGradient><clipPath id="bc"><circle r="92"/></clipPath></defs><ellipse cy="112" rx="70" ry="8" fill="#0a3f1d" opacity=".55"/><circle r="92" fill="url(#bl)"/><g clip-path="url(#bc)" id="dm"></g><circle r="92" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2"/></svg></div>
+    <div class="top"><span class="dk">Call or Text 647-923-9394</span><span class="mb"><span class="lg"><img src="img/logo-mark.png" alt=""></span>Golf &amp; Wheels Exchange · Oakville</span></div>
+    <div class="art" id="gart"></div>
     <div><div class="sign">Golf Clubs</div><div class="sub"><span id="cg">Irons, drivers, wedges, putters and full sets</span><span class="go">Shop Golf →</span></div></div>
   </a>
 </main>
@@ -208,8 +210,34 @@ dialog::backdrop{background:rgba(8,10,12,.6)}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const money=n=>'$'+Number(n).toLocaleString('en-CA');
-// golf ball dimples
-{let h='';for(let r=14;r<100;r+=15){const n=Math.max(1,Math.round(2*Math.PI*r/15));for(let i=0;i<n;i++){const a=i/n*2*Math.PI+(r%2?0.2:0);h+=`<circle cx="${(r*Math.cos(a)).toFixed(1)}" cy="${(r*Math.sin(a)).toFixed(1)}" r="${(4.6-r/60).toFixed(1)}" fill="#c3cbbf" opacity=".75"/>`}}$('#dm').innerHTML=h}
+// golf ball
+function golfBall(id){
+  const R=92,N=360,out=[],ga=Math.PI*(3-Math.sqrt(5)),tx=0.45,ty=-0.35;
+  for(let i=0;i<N;i++){
+    let y=1-2*(i+.5)/N,rr=Math.sqrt(1-y*y),t=ga*i,x=Math.cos(t)*rr,z=Math.sin(t)*rr;
+    // tilt so no pole sits in the middle
+    let y1=y*Math.cos(tx)-z*Math.sin(tx),z1=y*Math.sin(tx)+z*Math.cos(tx);
+    let x2=x*Math.cos(ty)+z1*Math.sin(ty),z2=-x*Math.sin(ty)+z1*Math.cos(ty);
+    if(z2<0.06)continue;
+    const px=R*x2,py=R*y1,r=7.4,a=Math.atan2(py,px)*180/Math.PI,rx=(r*z2).toFixed(2),ry=r.toFixed(2),f=Math.min(1,z2*2.2);
+    const g=`translate(${px.toFixed(1)} ${py.toFixed(1)}) rotate(${a.toFixed(1)})`;
+    // dark cup, then a lit lip offset toward the bottom-right (away from the light)
+    const ox=(1.6*z2).toFixed(2);
+    out.push(`<g transform="${g}" opacity="${f.toFixed(2)}"><ellipse rx="${rx}" ry="${ry}" fill="#7f8a7c" opacity=".38"/><ellipse rx="${(rx*.78).toFixed(2)}" ry="${(ry*.78).toFixed(2)}" transform="rotate(${(-a).toFixed(1)}) translate(${ox} ${ox}) rotate(${a.toFixed(1)})" fill="#ffffff" opacity=".55"/></g>`);
+  }
+  return `<svg viewBox="-110 -110 220 230" aria-hidden="true"><defs>
+<radialGradient id="${id}b" cx=".38" cy=".32" r=".78"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#eef1ec"/><stop offset=".85" stop-color="#cfd6cb"/><stop offset="1" stop-color="#9eaa99"/></radialGradient>
+<radialGradient id="${id}s" cx=".38" cy=".32" r=".8"><stop offset=".55" stop-color="#0d3a1b" stop-opacity="0"/><stop offset="1" stop-color="#0d3a1b" stop-opacity=".38"/></radialGradient>
+<radialGradient id="${id}h" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<radialGradient id="${id}sh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#062b13" stop-opacity=".7"/><stop offset="1" stop-color="#062b13" stop-opacity="0"/></radialGradient>
+<clipPath id="${id}c"><circle r="92"/></clipPath></defs>
+<ellipse cy="110" rx="78" ry="11" fill="url(#${id}sh)"/>
+<circle r="92" fill="url(#${id}b)"/>
+<g clip-path="url(#${id}c)">${out.join('')}<circle r="92" fill="url(#${id}s)"/><ellipse cx="-34" cy="-40" rx="30" ry="20" transform="rotate(-35 -34 -40)" fill="url(#${id}h)"/></g>
+<circle r="91.5" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="1.5"/>
+</svg>`;
+}
+$('#gart').innerHTML=golfBall('gb');
 
 const COPY={
   rims:{loc:{h:'Pick Up at Bronte Road and the QEW',p:'Our rims are at our storage unit on Bronte Road, right by the QEW in Oakville. Viewings and pickups are by appointment, so text us to book a time.',img:'img/area-rims.jpg',pin:'Bronte Rd & QEW',alt:'Map of Bronte Road and the QEW in Oakville with a pin at our storage unit',maps:'https://www.google.com/maps/search/702+Bronte+Rd,+Oakville,+ON'},
@@ -224,7 +252,7 @@ let DATA=[],view='rims',q='',f={size:'All',tires:'All',make:'All'},sort='brand';
 function facts(list){
   if(view==='rims'){const live=list.filter(x=>x.status==='Active');const w=live.filter(x=>x.tires==='Winter').length;const lo=Math.min(...live.map(x=>x.price));
     return [[live.length,'Sets for Sale'],[w,'Winter Sets'],[money(lo),'Lowest Price']];}
-  const live=list.filter(x=>x.status==='Active');return [[live.length,'Listings'],[money(Math.min(...live.map(x=>x.price))),'Starting At'],['L & R','Lefty and Righty']];
+  return [['$10+','Single Clubs'],['$199+','Full Sets'],['2,000+','Clubs in Stock']];
 }
 function render(){
   document.body.className='in v-'+view;
