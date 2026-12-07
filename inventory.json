@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "listings": [
   {
    "id": "001",
@@ -1000,6 +1000,19 @@
    "tires": "Winter",
    "make": "BMW",
    "fb": "https://www.facebook.com/marketplace/item/2067184480720064/"
+  },
+  {
+   "id": "081",
+   "cat": "rims",
+   "title": "OEM BMW X5 X6 22\" Style 742M Staggered Rims + Tires w/ TPMS",
+   "price": 3999,
+   "status": "Active",
+   "photo": "img/rims-081.jpg",
+   "listed": "12/7",
+   "size": 22,
+   "tires": "Summer",
+   "make": "BMW",
+   "fb": "https://www.facebook.com/marketplace/item/935815712854617/"
   }
  ]
 }
