@@ -33,7 +33,7 @@ button{font:inherit}
 <body>
 
 <style>
-#door{display:flex;min-height:100svh;background:var(--asph)}
+#door{display:flex;min-height:calc(100svh - 56px);background:var(--asph)}
 .dr{flex:1;position:relative;display:grid;grid-template-rows:auto 1fr auto;padding:clamp(20px,4vw,48px);color:#fff;text-decoration:none;overflow:hidden;transition:flex .5s cubic-bezier(.2,.8,.2,1)}
 .dr.w{background:radial-gradient(120% 90% at 50% 70%,#2a2f36 0%,#15181c 60%)}
 .dr.g{background:radial-gradient(120% 90% at 50% 70%,#1d9a4b 0%,#0f5c2b 70%)}
@@ -67,6 +67,7 @@ button{font:inherit}
     <div><div class="sign">Golf Clubs</div><div class="sub"><span id="cg">Irons, drivers, wedges, putters and full sets</span><span class="go">Shop Golf →</span></div></div>
   </a>
 </main>
+<a id="sellbar" href="#sell"><span>Selling golf clubs or rims?<span class="lt"> We buy, fast, and we pick up.</span></span> <b>Sell to Us →</b></a>
 
 <style>
 #shop{display:none}
@@ -97,6 +98,7 @@ body.v-golf{--acc:var(--lime);--accInk:#0b3d1c}
   <header class="bar"><div class="wrap">
     <a class="brand" href="#"><img src="img/logo-mark.png" alt="">Golf &amp; Wheels Exchange</a>
     <nav class="tabs" aria-label="Shops"><a href="#rims" id="t-rims">Rims &amp; Wheels</a><a href="#golf" id="t-golf">Golf Clubs</a></nav>
+    <a class="sellbtn" href="#sell">Sell to Us</a>
     <a class="call" href="tel:+16479239394">647-923-9394</a>
   </div></header>
 
@@ -191,6 +193,163 @@ footer p{margin:4px 0;font-size:14px}
 </div>
 
 <style>
+#sell{display:none}
+body.sell #door,body.sell #sellbar,body.in #sellbar{display:none}body.sell #sell{display:block}
+#sellbar{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;min-height:56px;padding:8px 16px;background:var(--lime);color:#0b3d1c;text-decoration:none;font-weight:600;font-size:15px;text-align:center}
+#sellbar b{font-family:Archivo,sans-serif;font-stretch:115%;font-weight:800;background:#0b3d1c;color:var(--lime);padding:6px 14px;border-radius:999px;white-space:nowrap}
+@media(max-width:700px){#sellbar .lt{display:none}#sellbar{flex-wrap:nowrap;font-size:14px}}
+.sellbtn{white-space:nowrap;font-weight:700;text-decoration:none;padding:8px 14px;border-radius:999px;background:var(--lime);color:#0b3d1c}
+#sell{--acc:var(--lime);--accInk:#0b3d1c}
+.shero{background:linear-gradient(100deg,#0f5c2b 0%,#1d9a4b 100%);color:#fff}
+.shero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:32px;align-items:center}
+.kick{display:inline-block;background:var(--lime);color:#0b3d1c;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin-bottom:14px}
+.shero h1{font-size:clamp(34px,5vw,58px);font-weight:900;text-wrap:balance}
+.shero p{margin:14px 0 0;font-size:17px;max-width:56ch;opacity:.92}
+.ticks{display:flex;flex-wrap:wrap;gap:8px 18px;margin:18px 0 0;padding:0;list-style:none;font-weight:600}
+.ticks li::before{content:"✓ ";color:var(--lime)}
+.fast{background:#0b1f12;border:2px solid var(--lime);border-radius:22px;padding:24px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.fast .lab{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--lime)}
+.fast h2{font-size:clamp(26px,3vw,34px);margin:8px 0 4px}
+.fast .num{display:block;font:900 clamp(34px,4.4vw,48px)/1.05 Archivo,sans-serif;font-stretch:115%;color:#fff;text-decoration:none;margin:6px 0 14px}
+.fast .cta{margin-top:0}
+.fast .btn{border-color:rgba(255,255,255,.3);color:#fff;flex:1;justify-content:center}
+.fast .btn.main{background:var(--lime);color:#0b3d1c;border-color:var(--lime)}
+.fast small{display:block;margin-top:12px;opacity:.8;font-size:13px}
+@keyframes gnwPulse{0%,100%{box-shadow:0 0 0 0 rgba(159,227,106,.6)}50%{box-shadow:0 0 0 10px rgba(159,227,106,0)}}
+.fast .btn.main{animation:gnwPulse 2.2s ease-in-out infinite}
+.sok{grid-column:1/-1;background:var(--lime);color:#0b3d1c;border-radius:16px;padding:16px 18px;font-weight:600}
+.sok b{display:block;font:800 20px/1.2 Archivo,sans-serif;font-stretch:115%}
+.ssteps{background:light-dark(#f4f6f8,#14171b)}
+.ssteps .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.sbody .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px;align-items:start}
+.sbody h2{font-size:clamp(26px,3vw,36px)}
+.buy{display:grid;gap:14px;margin-top:16px}
+.buy div{border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.buy h3{font-size:19px;margin-bottom:4px}
+.buy p{margin:0;color:var(--soft)}
+.textit{margin-top:16px;padding:16px 18px;border-radius:16px;background:light-dark(#eef8e6,#16221a)}
+.textit a{font-weight:800}
+.sform{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:grid;gap:14px;box-shadow:0 1px 3px rgba(0,0,0,.06),0 8px 24px rgba(0,0,0,.06)}
+.sform .hint{margin:-6px 0 0;color:var(--soft);font-size:14px}
+.sform label,.sform legend{font-weight:600;font-size:15px}
+.sform fieldset{border:0;padding:0;margin:0}
+.sform input[type=text],.sform input[type=tel],.sform input[type=email],.sform textarea{width:100%;margin-top:6px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:inherit;font-size:16px}
+.sform textarea{min-height:110px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.pick label{position:relative}
+.pick input{position:absolute;opacity:0;inset:0}
+.pick span{display:inline-block;padding:10px 16px;border:1px solid var(--line);border-radius:999px;cursor:pointer;font-weight:600}
+.pick input:checked+span{background:var(--lime);color:#0b3d1c;border-color:var(--lime)}
+.pick input:focus-visible+span{outline:3px solid var(--lime);outline-offset:2px}
+.drop{display:grid;place-items:center;gap:4px;margin-top:8px;padding:20px;border:2px dashed var(--line);border-radius:14px;text-align:center;cursor:pointer;color:var(--soft)}
+.drop b{color:var(--ink)}
+.thumbs{display:flex;flex-wrap:wrap;gap:8px}
+.thumbs img{width:72px;height:72px;object-fit:cover;border-radius:10px}
+.sform button[type=submit]{min-height:52px;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:700;font-size:17px;cursor:pointer}
+.sform button[disabled]{opacity:.6}
+.hp{position:absolute;left:-9999px}
+@media(max-width:760px){.shero .wrap,.sbody .wrap,.ssteps .wrap{grid-template-columns:1fr}.fast{order:-1}.two{grid-template-columns:1fr}}
+</style>
+<div id="sell">
+  <header class="bar"><div class="wrap">
+    <a class="brand" href="#"><img src="img/logo-mark.png" alt="">Golf &amp; Wheels Exchange</a>
+    <nav class="tabs" aria-label="Shops"><a href="#rims">Rims &amp; Wheels</a><a href="#golf">Golf Clubs</a></nav>
+    <a class="call" href="tel:+16479239394">647-923-9394</a>
+  </div></header>
+
+  <section class="shero band"><div class="wrap">
+    <div class="sok" id="sok" hidden><b>Thanks, we got it!</b>We'll look over your photos and get back to you soon. Want an answer faster? Call or text 647-923-9394.</div>
+    <div>
+      <span class="kick">Sell to Us</span>
+      <h1>Sell your golf clubs or rims. Fast, easy, and we pick up.</h1>
+      <p>Skip the listings, the no-shows and the back-and-forth. Send us a few photos, get an offer, and we come to you.</p>
+      <ul class="ticks"><li>Quick offers</li><li>We pick up</li><li>No listing, no strangers</li></ul>
+    </div>
+    <div class="fast">
+      <div class="lab">Fastest way to sell</div>
+      <h2>Call or text us now</h2>
+      <a class="num" href="tel:+16479239394">647-923-9394</a>
+      <div class="cta">
+        <a class="btn main" href="sms:+16479239394?&amp;body=Hi%2C%20I%20have%20something%20to%20sell%3A%20">Text Us Photos</a>
+        <a class="btn" href="tel:+16479239394">Call Now</a>
+      </div>
+      <small>Texting a few photos is the quickest way to get an offer.</small>
+    </div>
+  </div></section>
+
+  <section class="ssteps band"><div class="wrap">
+    <div class="st"><div class="n">1</div><h3>Send photos</h3><p>Text them to 647-923-9394 or use the form below. A short description helps.</p></div>
+    <div class="st"><div class="n">2</div><h3>Get an offer</h3><p>We take a look and get back to you with a price. No obligation.</p></div>
+    <div class="st"><div class="n">3</div><h3>We pick up</h3><p>Say yes and we come to you. No driving, no meetups, no waiting around.</p></div>
+  </div></section>
+
+  <section class="sbody band"><div class="wrap">
+    <div>
+      <h2>What we buy</h2>
+      <div class="buy">
+        <div><h3>Golf clubs</h3><p>Full sets, irons, drivers, woods, hybrids, wedges, putters and bags. Single clubs too.</p></div>
+        <div><h3>Rims &amp; wheels</h3><p>OEM and aftermarket sets, with or without tires. Winter and summer setups.</p></div>
+      </div>
+      <div class="textit">In a hurry? Texting is faster than the form. <a href="sms:+16479239394?&amp;body=Hi%2C%20I%20have%20something%20to%20sell%3A%20">Text 647-923-9394 →</a></div>
+    </div>
+
+    <form class="sform" id="sf" action="https://formsubmit.co/info@golfnwheels.ca" method="POST" enctype="multipart/form-data">
+      <h2>Or send it online</h2>
+      <p class="hint">Add photos and a quick description. It comes straight to us.</p>
+      <input type="hidden" name="_subject" value="New Sell to Us request - golfnwheels.ca">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://golfnwheels.ca/#sent">
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <fieldset><legend>What are you selling?</legend>
+        <div class="pick">
+          <label><input type="radio" name="Selling" value="Golf clubs" required checked><span>Golf clubs</span></label>
+          <label><input type="radio" name="Selling" value="Rims / wheels"><span>Rims / wheels</span></label>
+          <label><input type="radio" name="Selling" value="Both"><span>Both</span></label>
+        </div>
+      </fieldset>
+      <div>
+        <label for="pk">Photos</label>
+        <label class="drop" for="pk"><b>+ Add photos</b><span>Up to 6. Tap to choose from your phone.</span></label>
+        <input id="pk" type="file" accept="image/*" multiple hidden>
+        <div id="phs" hidden></div>
+        <div class="thumbs" id="th"></div>
+      </div>
+      <div><label for="sd">Brief description</label><textarea id="sd" name="Description" required placeholder="e.g. Callaway Apex irons 5-PW, stiff shafts, good shape. Or: 20&quot; BMW OEM rims with winter tires."></textarea></div>
+      <div class="two">
+        <div><label for="sn">Name</label><input id="sn" type="text" name="Name" required autocomplete="name"></div>
+        <div><label for="sp">Phone</label><input id="sp" type="tel" name="Phone" required autocomplete="tel" placeholder="Best number to text"></div>
+      </div>
+      <div class="two">
+        <div><label for="se">Email (optional)</label><input id="se" type="email" name="email" autocomplete="email"></div>
+        <div><label for="sa">Pickup area</label><input id="sa" type="text" name="Pickup area" placeholder="e.g. Mississauga"></div>
+      </div>
+      <button type="submit" id="sb">Send to Golf &amp; Wheels</button>
+    </form>
+  </div></section>
+
+  <footer class="band"><div class="wrap">
+    <img src="img/logo.png" alt="Golf &amp; Wheels Exchange logo">
+    <div><p>Golf &amp; Wheels Exchange · Oakville, Ontario</p><p>647-923-9394 · info@golfnwheels.ca</p></div>
+  </div></footer>
+</div>
+<script>
+{
+const pk=document.getElementById('pk'),phs=document.getElementById('phs'),th=document.getElementById('th'),sf=document.getElementById('sf'),sb=document.getElementById('sb');
+let busy=Promise.resolve();
+const shrink=f=>new Promise(res=>{const u=URL.createObjectURL(f),im=new Image();im.onload=()=>{const k=Math.min(1,1600/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);c.toBlob(b=>res(b?new File([b],f.name.replace(/\.\w+$/,'')+'.jpg',{type:'image/jpeg'}):f),'image/jpeg',.8)};im.onerror=()=>{URL.revokeObjectURL(u);res(f)};im.src=u});
+pk.addEventListener('change',()=>{
+  const files=[...pk.files].slice(0,6);phs.innerHTML='';th.innerHTML='';pk.removeAttribute('name');
+  busy=(async()=>{try{
+    for(const [i,f] of files.entries()){const s=await shrink(f),dt=new DataTransfer();dt.items.add(s);const inp=document.createElement('input');inp.type='file';inp.name='photo'+(i+1);inp.files=dt.files;phs.appendChild(inp);const t=document.createElement('img');t.src=URL.createObjectURL(s);t.alt='';th.appendChild(t)}
+  }catch(e){phs.innerHTML='';pk.name='attachment';th.innerHTML='';files.forEach(f=>{const t=document.createElement('img');t.src=URL.createObjectURL(f);t.alt='';th.appendChild(t)})}})();
+});
+sf.addEventListener('submit',async e=>{if(sf.dataset.ok)return;e.preventDefault();sb.disabled=true;sb.textContent='Sending…';await busy;sf.dataset.ok=1;sf.submit()});
+}
+</script>
+
+<style>
 dialog{border:0;border-radius:20px;padding:0;max-width:min(760px,94vw);width:100%;background:var(--card);color:var(--ink)}
 dialog::backdrop{background:rgba(8,10,12,.6)}
 .dg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
@@ -281,6 +440,7 @@ function render(){
 function route(){
   const h=location.hash.slice(1);
   if(h==='rims'||h==='golf'){view=h;q='';$('#q').value='';f={size:'All',tires:'All',make:'All'};sort='brand';render();window.scrollTo(0,0)}
+  else if(h==='sell'||h==='sent'){document.body.className='sell';$('#sok').hidden=h!=='sent';window.scrollTo(0,0)}
   else{document.body.className='';}
 }
 $('#filters').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;f[b.dataset.k]=b.dataset.v;render()});
