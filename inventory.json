@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "listings": [
   {
    "id": "001",
@@ -1013,6 +1013,19 @@
    "tires": "Summer",
    "make": "BMW",
    "fb": "https://www.facebook.com/marketplace/item/935815712854617/"
+  },
+  {
+   "id": "082",
+   "cat": "rims",
+   "title": "18\" OEM Maserati Ghibli Staggered Rims & Pirelli Winter Tires w/ TPMS",
+   "price": 1099,
+   "status": "Active",
+   "photo": "img/rims-082.jpg",
+   "listed": "12/8",
+   "size": 18,
+   "tires": "Winter",
+   "make": "Maserati",
+   "fb": "https://www.facebook.com/marketplace/item/1121804233949570/"
   }
  ]
 }
