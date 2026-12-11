@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "listings": [
   {
    "id": "001",
@@ -1013,6 +1013,19 @@
    "tires": "Winter",
    "make": "Maserati",
    "fb": "https://www.facebook.com/marketplace/item/29601477066115428/"
+  },
+  {
+   "id": "083",
+   "cat": "rims",
+   "title": "Set of OEM 20” BMW X5 Rims On Bridgestone Blizzak Winter tires",
+   "price": 2499,
+   "status": "Active",
+   "photo": "img/rims-083.jpg",
+   "listed": "12/11",
+   "size": 20,
+   "tires": "Winter",
+   "make": "BMW",
+   "fb": "https://www.facebook.com/marketplace/item/1885883132759917/"
   }
  ]
 }
