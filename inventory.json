@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "listings": [
   {
    "id": "001",
@@ -527,19 +527,6 @@
    "fb": "https://www.facebook.com/marketplace/item/2308773543187830/"
   },
   {
-   "id": "044",
-   "cat": "rims",
-   "title": "Set of OEM 20” Mercedes GLE 350/450 Rims on Winter Tires",
-   "price": 1649,
-   "status": "Active",
-   "photo": "img/rims-044.jpg",
-   "listed": "11/17",
-   "size": 20,
-   "tires": "Winter",
-   "make": "Mercedes-Benz",
-   "fb": "https://www.facebook.com/marketplace/item/29812432581686722/"
-  },
-  {
    "id": "045",
    "cat": "rims",
    "title": "Set of OEM 22” Cadillac Escalade Sport Rims on Bridgestone All Season Tires",
@@ -616,19 +603,6 @@
    "tires": "All Season",
    "make": "Toyota",
    "fb": "https://www.facebook.com/marketplace/item/29867506006179578/"
-  },
-  {
-   "id": "051",
-   "cat": "rims",
-   "title": "Set of OEM 19” Toyota RAV4 Limitied Rims On Toyo All Season Tires",
-   "price": 1499,
-   "status": "Active",
-   "photo": "img/rims-051.jpg",
-   "listed": "11/17",
-   "size": 19,
-   "tires": "All Season",
-   "make": "Toyota",
-   "fb": "https://www.facebook.com/marketplace/item/40501867399456508/"
   },
   {
    "id": "052",
@@ -720,19 +694,6 @@
    "tires": "Other Tires",
    "make": "Nissan",
    "fb": "https://www.facebook.com/marketplace/item/40469280352717776/"
-  },
-  {
-   "id": "059",
-   "cat": "rims",
-   "title": "Set of OEM 20” Ford F250/F350 Rims",
-   "price": 1499,
-   "status": "Active",
-   "photo": "img/rims-059.jpg",
-   "listed": "11/17",
-   "size": 20,
-   "tires": "Rims Only",
-   "make": "Ford",
-   "fb": "https://www.facebook.com/marketplace/item/29896990219926422/"
   },
   {
    "id": "060",
