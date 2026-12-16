@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "listings": [
   {
    "id": "001",
@@ -66,19 +66,6 @@
    "tires": "Winter",
    "make": "Lexus",
    "fb": "https://www.facebook.com/marketplace/item/29151555147872877/"
-  },
-  {
-   "id": "007",
-   "cat": "rims",
-   "title": "Set of OEM Staggered 19” Porsche Panamera Rims On Michelin Winter Tires",
-   "price": 699,
-   "status": "Active",
-   "photo": "img/rims-007.jpg",
-   "listed": "12/3",
-   "size": 19,
-   "tires": "Winter",
-   "make": "Porsche",
-   "fb": "https://www.facebook.com/marketplace/item/29150136007941417/"
   },
   {
    "id": "008",
