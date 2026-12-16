@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "listings": [
   {
    "id": "001",
@@ -974,6 +974,19 @@
    "tires": "Winter",
    "make": "BMW",
    "fb": "https://www.facebook.com/marketplace/item/1734196404789020/"
+  },
+  {
+   "id": "084",
+   "cat": "rims",
+   "title": "Set of OEM 17” Ram 2500 Rims On Toyo Open Country A/T Tires",
+   "price": 1899,
+   "status": "Active",
+   "photo": "img/rims-084.jpg",
+   "listed": "12/16",
+   "size": 17,
+   "tires": "All Season",
+   "make": "Ram",
+   "fb": "https://www.facebook.com/marketplace/item/1844386950150755/"
   }
  ]
 }
