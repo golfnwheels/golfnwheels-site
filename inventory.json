@@ -987,6 +987,19 @@
    "tires": "All Season",
    "make": "Ram",
    "fb": "https://www.facebook.com/marketplace/item/40628353876812261/"
+  },
+  {
+   "id": "085",
+   "cat": "rims",
+   "title": "Set of OEM 21” BMW X7 Rims On Bridgestone Blizzak LM001 Winter Tires",
+   "price": 2499,
+   "status": "Active",
+   "photo": "img/rims-085.jpg",
+   "listed": "12/18",
+   "size": 21,
+   "tires": "Winter",
+   "make": "BMW",
+   "fb": "https://www.facebook.com/marketplace/item/1580664766939424/"
   }
  ]
 }
