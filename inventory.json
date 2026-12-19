@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "listings": [
   {
    "id": "001",
@@ -538,19 +538,6 @@
    "tires": "Winter",
    "make": "Volkswagen",
    "fb": "https://www.facebook.com/marketplace/item/29317829104535394/"
-  },
-  {
-   "id": "047",
-   "cat": "rims",
-   "title": "Set of OEM 20” Kia Sorento Rims on Continental All Season Tires",
-   "price": 1299,
-   "status": "Active",
-   "photo": "img/rims-047.jpg",
-   "listed": "11/17",
-   "size": 20,
-   "tires": "All Season",
-   "make": "Kia",
-   "fb": "https://www.facebook.com/marketplace/item/29844704838530634/"
   },
   {
    "id": "048",
