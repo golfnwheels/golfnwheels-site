@@ -987,6 +987,19 @@
    "tires": "Winter",
    "make": "BMW",
    "fb": "https://www.facebook.com/marketplace/item/1580664766939424/"
+  },
+  {
+   "id": "086",
+   "cat": "rims",
+   "title": "Acura RDX 18” Enkei Rims On Michelin Latitude X-Ice Winter Tires",
+   "price": 999,
+   "status": "Active",
+   "photo": "img/rims-086.jpg",
+   "listed": "12/19",
+   "size": 18,
+   "tires": "Winter",
+   "make": "Acura",
+   "fb": "https://www.facebook.com/marketplace/item/1796672399124651/"
   }
  ]
 }
