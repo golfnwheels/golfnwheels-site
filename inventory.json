@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "listings": [
   {
    "id": "001",
@@ -232,19 +232,6 @@
    "tires": "All Season",
    "make": "BMW",
    "fb": "https://www.facebook.com/marketplace/item/41919044644361076/"
-  },
-  {
-   "id": "021",
-   "cat": "rims",
-   "title": "Set of OEM Audi Q8 20” Rims on Contienital Winter Tires",
-   "price": 1499,
-   "status": "Active",
-   "photo": "img/rims-021.jpg",
-   "listed": "12/3",
-   "size": 20,
-   "tires": "Winter",
-   "make": "Audi",
-   "fb": "https://www.facebook.com/marketplace/item/29611920568491263/"
   },
   {
    "id": "022",
@@ -974,19 +961,6 @@
    "tires": "All Season",
    "make": "Ram",
    "fb": "https://www.facebook.com/marketplace/item/40628353876812261/"
-  },
-  {
-   "id": "085",
-   "cat": "rims",
-   "title": "Set of OEM 21” BMW X7 Rims On Bridgestone Blizzak LM001 Winter Tires",
-   "price": 2499,
-   "status": "Active",
-   "photo": "img/rims-085.jpg",
-   "listed": "12/18",
-   "size": 21,
-   "tires": "Winter",
-   "make": "BMW",
-   "fb": "https://www.facebook.com/marketplace/item/1580664766939424/"
   },
   {
    "id": "086",
