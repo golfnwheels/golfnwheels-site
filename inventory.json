@@ -42,19 +42,6 @@
    "fb": "https://www.facebook.com/marketplace/item/29397133636634155/"
   },
   {
-   "id": "005",
-   "cat": "rims",
-   "title": "Set of Aftermarket 24” Cadillac Escalade Rims On All Season Tires",
-   "price": 1099,
-   "status": "Active",
-   "photo": "img/rims-005.jpg",
-   "listed": "12/3",
-   "size": 24,
-   "tires": "All Season",
-   "make": "Cadillac",
-   "fb": "https://www.facebook.com/marketplace/item/30231593013125419/"
-  },
-  {
    "id": "006",
    "cat": "rims",
    "title": "Set of 18” Lexus RX350 Rims on Michelin X-Ice Winter Tires",
@@ -319,19 +306,6 @@
    "fb": "https://www.facebook.com/marketplace/item/29615178731470125/"
   },
   {
-   "id": "029",
-   "cat": "rims",
-   "title": "Set of OEM 20” Mercedes GLE 350/450 Rims on Pirelli Winter Tires",
-   "price": 1399,
-   "status": "Active",
-   "photo": "img/rims-029.jpg",
-   "listed": "11/27",
-   "size": 20,
-   "tires": "Winter",
-   "make": "Mercedes-Benz",
-   "fb": "https://www.facebook.com/marketplace/item/30152793600971868/"
-  },
-  {
    "id": "031",
    "cat": "rims",
    "title": "Set of OEM 20\" Lincoln Corsair Gloss Black Rims/Wheels on Continental Tires - 5x108",
@@ -369,19 +343,6 @@
    "tires": "Winter",
    "make": "Toyota",
    "fb": "https://www.facebook.com/marketplace/item/40833454322966076/"
-  },
-  {
-   "id": "034",
-   "cat": "rims",
-   "title": "Set of OEM 22” Ram 1500 Rims On Pirelli Scorpion All Season Tires",
-   "price": 1499,
-   "status": "Active",
-   "photo": "img/rims-034.jpg",
-   "listed": "11/20",
-   "size": 22,
-   "tires": "All Season",
-   "make": "Ram",
-   "fb": "https://www.facebook.com/marketplace/item/30134805242872034/"
   },
   {
    "id": "035",
