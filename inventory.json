@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-27",
  "listings": [
   {
    "id": "001",
@@ -499,19 +499,6 @@
    "tires": "All Season",
    "make": "Volvo",
    "fb": "https://www.facebook.com/marketplace/item/41339062802375361/"
-  },
-  {
-   "id": "049",
-   "cat": "rims",
-   "title": "Set of OEM 17” Ford Focus Rims on Nexen Winter Tires",
-   "price": 699,
-   "status": "Active",
-   "photo": "img/rims-049.jpg",
-   "listed": "11/17",
-   "size": 17,
-   "tires": "Winter",
-   "make": "Ford",
-   "fb": "https://www.facebook.com/marketplace/item/29597844583248027/"
   },
   {
    "id": "050",
